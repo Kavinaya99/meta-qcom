@@ -34,6 +34,7 @@ SRC_URI = "git://github.com/qualcomm-linux/kernel.git;${SRCBRANCH};protocol=http
 # Additional kernel configs.
 SRC_URI += " \
     file://configs/bsp-additions.cfg \
+    file://0001-DNM-WA-to-boot-on-hawi-v2-device.patch \
 "
 
 SRC_URI:append:ipq9574 = " file://configs/ipq9574.cfg"
